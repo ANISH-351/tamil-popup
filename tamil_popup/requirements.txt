@@ -1,0 +1,10 @@
+PyQt6>=6.6
+pyperclip>=1.8
+requests>=2.31
+pywin32>=306
+keyboard>=0.13.5   # only used as a fallback if RegisterHotKey is refused
+
+# development / packaging
+pytest>=8
+pyinstaller>=6.3
+pillow>=10        # tools/make_icon.py and PyInstaller icon handling
